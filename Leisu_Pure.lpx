@@ -89,5 +89,5 @@ request if ${url} ~= /^https?:\/\/cdn\.leisu\.com\/app-ad\// then reject_dict(20
 [Script]
 response if ${url} ~= /^https:\/\/app-gateway\.leisuapi\.com\/v\d+\/app\/mobile\/params/ && ${response.status} == 200 then script("https://raw.githubusercontent.com/zeromagic46/loon-plugins/main/leisu_no_ad.js") with tag="雷速全局去广告开关", requires_body=true, timeout=15
 
-[Mitm]
+[MitM]
 hostname = app-gateway.leisuapi.com, cdn.leisu.com, s3plus.meituan.net, img1.360buyimg.com
